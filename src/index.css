@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body, #root {
+  margin: 0;   /* remove the upper lining */
+  padding: 0;
+  background-color: #1a1025; /* match portfolio bg */
+}
